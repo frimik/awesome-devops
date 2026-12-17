@@ -198,6 +198,7 @@ Smart Rebuilds, Continuous Feedback, Live Updates, Snapshots, and a lot more. ti
 ## Continuous Integration / Continuous Delivery 
 
 - [Concourse CI](https://concourse-ci.org/) - Continuous thingdoer - Concourse presents a general approach to automation that makes it great for CI/CD.
+- [Worre](https://worre.dev/) - Windows app that shows the latest recorded deployment per Azure DevOps Environment and which pipeline runs are waiting for approval.
 
 ## Python
 

@@ -125,6 +125,7 @@ Smart Rebuilds, Continuous Feedback, Live Updates, Snapshots, and a lot more. ti
 ### Observability
 
 - [gosivy](https://github.com/nakabonne/gosivy) - Another visualization tool for Go process metrics.
+- [ZeroLog Monitoring Converter](https://github.com/ZerologCH/monitoring-converter) - MIT Rust/WASM converter for monitoring configs across 11 platforms (Prometheus, Zabbix, PRTG, etc.) with alert-loss diagnostics. [monitoring-converter.zerolog.ch](https://monitoring-converter.zerolog.ch/)
 
 #### Prometheus
 

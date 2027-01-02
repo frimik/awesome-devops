@@ -15,7 +15,7 @@ A list of truly awesome SRE or DevOps related stuff.
 - [kubeapps](https://kubeapps.com/) - Your Application Dashboard for Kubernetes
 - [helm-controller](https://github.com/k3s-io/helm-controller) - A simple way to manage helm charts (v2 and v3) with a Custom Resource Definitions in k8s.
 - [carvel](https://carvel.dev/) - Carvel provides a set of reliable, single-purpose, composable tools that aid in your application building, configuration, and deployment to Kubernetes.
-- [k8s-image-swaper](https://github.com/estahn/k8s-image-swapper) - :wheel_of_dharma: Mirror images into your own registry and swap image references automatically.
+- [k8s-image-swapper](https://github.com/estahn/k8s-image-swapper) - :wheel_of_dharma: Mirror images into your own registry and swap image references automatically.
 - [banzaicloud/bank-vaults](https://github.com/banzaicloud/bank-vaults) - A Vault swiss-army knife: a K8s operator, Go client with automatic token renewal, automatic configuration, multiple unseal options and more. A CLI tool to init, unseal and configure Vault (auth methods, secret engines). Direct secret injection into Pods.
 - [Contour](https://projectcontour.io/) - open source Kubernetes ingress controller providing the control plane for the Envoy edge and service proxy.​ 
 - [kubernetes-secret-generator](https://github.com/mittwald/kubernetes-secret-generator) - Kubernetes controller for automatically generating and updating secrets
@@ -40,7 +40,7 @@ A list of truly awesome SRE or DevOps related stuff.
 - [Prometheus](http://prometheus.io/) - Obviously ...
 - [Karma](https://github.com/prymitive/karma) - Alert dashboard for Prometheus Alertmanager
 - [Loki](https://github.com/grafana/loki) - Like Prometheus, but for logs. https://grafana.com/loki
-- [promcat](https://promcat.io/) - A resource catalog for enterprise-class Prometheus monitoringyou
+- [promcat](https://promcat.io/) - A resource catalog for enterprise-class Prometheus monitoring
 - [dark](https://github.com/K-Phoen/dark) - (grafana) Dashboards As Resources in Kubernetes
 - [grabana](https://github.com/K-Phoen/grabana) - User-friendly Go library for building Grafana dashboards
 
